@@ -4,11 +4,7 @@
 ![TorchVision](https://img.shields.io/badge/TorchVision-000?style=for-the-badge&logo=apachenetbeanside&logoColor=white)
 ![Made with Love](https://img.shields.io/badge/Made%20with-%E2%9D%A4-red?style=for-the-badge)
 
-<p align="center">
-  <img src="docs/animal-faces-loop.gif" alt="Animal Faces training animation" width="78%" />
-  <br/>
-  <i>Drop in your own GIF/demo inside <code>docs/animal-faces-loop.gif</code> to bring this README to life.</i>
-</p>
+
 
 ## ✨ Project Overview
 A compact PyTorch pipeline that learns to recognize cat, dog, and wild animal faces from the AFHQ dataset. The notebook walks through:
